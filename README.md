@@ -683,7 +683,7 @@ The MIPI CSI-2 RX Subsystem configuration is as follows: The MIPI CSI-2 RX Subsy
 
 ![MIPI CSI-2 RX Subsystem configuration](https://i-blog.csdnimg.cn/direct/61f21c35d07340a6bd1b8f4feee1a7c0.png)
 
-![MIPI CSI-2 RX Subsystem in Block Design](https://i-blog.csdnimg.cn/direct/bf43d1fa143b4ffc9d4c71856740d6a7.png)
+![MIPI CSI-2 RX Subsystem in Block Design](https://i-blog.csdnimg.cn/direct/58486bae65e34bc1b2a54d35f598dd42.png)
 
 ## Bayer To RGB Image Format Conversion
 
@@ -691,7 +691,7 @@ Call the third-party Bayer To RGB IP to implement RAW to RGB conversion. This IP
 
 ![Bayer To RGB configuration](https://i-blog.csdnimg.cn/direct/0b8c89f294194524bb42b1cebeb7bdce.png)
 
-![Bayer To RGB in Block Design](https://i-blog.csdnimg.cn/direct/05ca9051c37d4d77bbf6bed30869e691.png)
+![Bayer To RGB in Block Design](https://i-blog.csdnimg.cn/direct/9afbea685f394edb8fc68f8720142363.png)
 
 ## Gamma Correction
 
@@ -699,7 +699,7 @@ Call the third-party Gamma Correction IP to implement gamma correction. This IP 
 
 ![Gamma LUT configuration](https://i-blog.csdnimg.cn/direct/cd537567c15d4f368cb86a1a76aa5dcc.png)
 
-![Gamma Correction in Block Design](https://i-blog.csdnimg.cn/direct/b2dace58b3e6479e929e3196dc5daeaf.png)
+![Gamma Correction in Block Design](https://i-blog.csdnimg.cn/direct/eb978fe2a8284500928832edabf482e0.png)
 
 ## Video Processing Subsystem Image Scaling
 
@@ -721,7 +721,7 @@ Advantage 5: The module occupies less FPGA logic resources. Compared with self-w
 
 The decoded MIPI video enters the Xilinx official VDMA IP core to implement 3-frame video buffering. The function is very simple. VDMA needs to be configured by Vitis or SDK software. In the Block Design it is as follows:
 
-![VDMA in Block Design](https://i-blog.csdnimg.cn/direct/dae87fff36db4e9db9a1f19dd2a0eb6b.png)
+![VDMA in Block Design](https://i-blog.csdnimg.cn/direct/db10707cc8ac4a82b144c60b50e8d1e3.png)
 
 ## HDMI 1.4/2.0 Transmitter Subsystem
 
@@ -753,9 +753,9 @@ The project source architecture includes the Vivado Block Design logic design an
 
 Taking Project Source 2 as an example, the Block Design logic design architecture screenshot is as follows: Taking Project Source 2 as an example, the post-synthesis source architecture is as follows:
 
-![Block Design architecture](https://i-blog.csdnimg.cn/direct/03850f5dc4a844659f86444364a014f7.png)
+![Block Design architecture](https://i-blog.csdnimg.cn/direct/af7108ecfadb41f8a0ec75a2a11dfdc1.png)
 
-![Post-synthesis source architecture](https://i-blog.csdnimg.cn/direct/0552475c9a774dfcbe2fb6eea73943cd.png)
+![Post-synthesis source architecture](https://i-blog.csdnimg.cn/direct/dc71db8cbf154e48a38917645d4dca95.png)
 
 ## Vitis Software Project Source Architecture
 
@@ -763,7 +763,7 @@ The Vitis software code is as follows: !!! Note !!! Note that the code is redund
 
 Project Source 1 uses the SDK of vivado2019.1;
 
-![Vitis software code](https://i-blog.csdnimg.cn/direct/618582ddc7124ceb88314d928251f19d.png)
+![Vitis software code](https://i-blog.csdnimg.cn/direct/c7d2350e20c9429dbecddbe5ec8abaa5.png)
 # 4. Project Source 1 Details -> KU3P Version
 
 Development board FPGA model: Xilinx -> Kintex7-UltraScale+ xcku3p-ffva676-2-i;
@@ -830,7 +830,7 @@ Project purpose: The purpose of this project is to let readers master the design
 
 The resource consumption and power consumption of the project are as follows:
 
-![Resource consumption and power consumption of Project Source 2](https://i-blog.csdnimg.cn/direct/8561baa459384e54966c6f5a561d26b7.png)
+![Resource consumption and power consumption of Project Source 2](https://i-blog.csdnimg.cn/direct/5d588fb66e224c1998acee0710f49810.png)
 
 # 6. Project Porting Instructions
 
